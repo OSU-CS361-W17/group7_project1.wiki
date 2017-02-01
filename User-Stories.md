@@ -1,8 +1,10 @@
 **Story:** As a player, I want to be able to shoot at my opponent, so that I can sink their ships and have a winning goal.
 
 **Conversation:**
+* Only shoot where player hasn't shot already
 
 **Confirmations:**
+
 
 ***
 
