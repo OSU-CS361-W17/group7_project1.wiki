@@ -1,9 +1,19 @@
-As a player, I want to be able to shoot at my opponent, so that I can sink their ships and have a winning goal.
+**Story:** As a player, I want to be able to shoot at my opponent, so that I can sink their ships and have a winning goal.
+**Conversation:**
+**Confirmations:**
 
-As a player, I want to be able to place my ships, so that my opponent has something to shoot at.
+**Story:** As a player, I want to be able to place my ships, so that my opponent has something to shoot at.
+**Conversation:**
+**Confirmations:**
 
-As a player, I want the AI to fire at my ships, so that I have the potential to lose.
+**Story:** As a player, I want the AI to fire at my ships, so that I have the potential to lose.
+**Conversation:**
+**Confirmations:**
 
-As a player, I want the AI to place its ships, so that I have something to fire at.
+**Story:** As a player, I want the AI to place its ships, so that I have something to fire at.
+**Conversation:**
+**Confirmations:**
 
-As a player, I want the game to end when all ships on one side are sunk, so that the game can have a winning condition.
+**Story:** As a player, I want the game to end when all ships on one side are sunk, so that the game can have a winning condition.
+**Conversation:**
+**Confirmations:**
