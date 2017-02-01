@@ -10,6 +10,7 @@
 **Story:** As a player, I want to be able to place my ships, so that my opponent has something to shoot at.
 
 **Conversation:**
+* Should only be able to place ships once. not move them in-game
 
 **Confirmations:**
 
