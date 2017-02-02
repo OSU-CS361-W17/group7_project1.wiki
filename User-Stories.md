@@ -15,6 +15,7 @@
 **Confirmations:**
 * Test that an unplaced ship remains at 0,0 if it's placed overlapping with another ship
 * Test that an unplaced ship remains at 0,0 if it's placed partially off-grid
+
 ***
 
 **Story:** As a player, I want the AI to fire at my ships, so that I have the potential to lose.
