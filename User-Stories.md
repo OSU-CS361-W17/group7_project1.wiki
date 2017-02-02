@@ -1,7 +1,6 @@
 **Story:** As a player, I want to be able to shoot at my opponent, so that I can sink their ships and have a winning goal.
 
 **Conversation:**
-* Only shoot where player hasn't shot already
 
 **Confirmations:**
 
@@ -10,10 +9,12 @@
 **Story:** As a player, I want to be able to place my ships, so that my opponent has something to shoot at.
 
 **Conversation:**
-* Should only be able to place ships once. not move them in-game
+* Ships should not be placed partially off-grid
+* Ships should not overlap
 
 **Confirmations:**
-
+* Test that an unplaced ship remains at 0,0 if it's placed overlapping with another ship
+* Test that an unplaced ship remains at 0,0 if it's placed partially off-grid
 ***
 
 **Story:** As a player, I want the AI to fire at my ships, so that I have the potential to lose.
