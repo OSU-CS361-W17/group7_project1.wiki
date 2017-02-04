@@ -34,6 +34,7 @@
 **Confirmations:**
 * Test for AI actually shooting by checking the playerHit/Miss ArrayLists for being empty, then fire a shot and check that one of the ArrayLists contains a Coords value. (These were all eventually re-written into one large "shootingTest" method however.)
 * Test for an edge case where the AI returns a _null_ shot value. (This actually also covers player shots.)
+
 ***
 
 **Story:** As a player, I want the AI to place its ships, so that I have something to fire at. 
