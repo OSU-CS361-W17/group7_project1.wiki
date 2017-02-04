@@ -28,9 +28,11 @@
 **Story:** As a player, I want the AI to fire at my ships, so that I have the potential to lose.
 
 **Conversation:**
-
+* The AI should fire randomly at the player.
+* The AI should not fire in the same place twice.
 **Confirmations:**
-
+* Test for AI actually shooting by checking the playerHit/Miss ArrayLists for being empty, then fire a shot and check that one of the ArrayLists contains a Coords value. (These were all eventually re-written into one large "shootingTest" method however.)
+* Test for an edge case where the AI returns a _null_ shot value. (This actually also covers player shots.)
 ***
 
 **Story:** As a player, I want the AI to place its ships, so that I have something to fire at. 
@@ -42,5 +44,5 @@
 * Make it randomized!
 
 **Confirmations:**
-* test that ships do not populate grid when given incorrect coords
-* test that all ships are placed
+* Test that ships do not populate grid when given incorrect coordinates.
+* Test that all ships are placed.
