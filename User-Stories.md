@@ -33,16 +33,17 @@
 
 ***
 
-**Story:** As a player, I want the AI to place its ships, so that I have something to fire at. (Brennan Giles)
+**Story:** As a player, I want the AI to place its ships, so that I have something to fire at. 
+(Brennan Giles)
 
 **Conversation:** 
-*Don't place ships off grid
-*Don't place ships on top of each other
-*Make it randomized!
+* Don't place ships off grid
+* Don't place ships on top of each other
+* Make it randomized!
 
 **Confirmations:**
-*test that ships do not populate grid when given incorrect coords
-*test that all ships are placed
+* test that ships do not populate grid when given incorrect coords
+* test that all ships are placed
 
 ***
 
