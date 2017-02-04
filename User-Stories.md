@@ -44,11 +44,3 @@
 **Confirmations:**
 * test that ships do not populate grid when given incorrect coords
 * test that all ships are placed
-
-***
-
-**Story:** As a player, I want the game to end when all ships on one side are sunk, so that the game can have a winning condition.
-
-**Conversation:**
-
-**Confirmations:**
